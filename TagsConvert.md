@@ -26,7 +26,7 @@ MV          | Anime – AMV         | 动画   | 動畫     | 动画    | 音乐
 TV          | Anime – Non-English | 动画   | 動畫     | 动画    | 非剧场版
 Movie       | Anime – Non-English | 动画   | 動畫     | 剧场版  | 剧场版
 Collection  | Anime – Non-English | 合集   | 季度全集 | 合集    | 合集（多为非剧场版）
-Raw         | Anime – Raw         | 动画   | RAW      | 动画    | 无字幕或仅有原音字幕
+Raw         | Anime – Raw         | 动画   | 動畫     | 动画    | 无字幕或仅有原音字幕
 English     | Anime – English     | 动画   | 動畫     | 动画    | 英文字幕
 
 ## Music

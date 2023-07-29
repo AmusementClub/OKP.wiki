@@ -3,13 +3,14 @@
 目前全部可用的类型：[OKP.Core.Interface.TorrentContent.ContentTypes](https://github.com/AmusementClub/OKP/blob/master/OKP.Core/Interface/TorrentContent.cs#L72)
 
 标签大致可以分为一类标签、二类标签，这些标签在[默认的分类映射规则](https://github.com/AmusementClub/OKP/tree/master/OKP.Core/config/tags)中会参与决策。  
-一类标签为 `Anime`、`Music`、`Comic`、`Novel`、`Action`、`Picture`、`Software`、`Others`，一般必须指定一个一类标签，若未指定则会以默认分类进行发布，目前 `Others` 等效于未指定一类标签，多个二类标签会优先使用排在首位的二类标签。下面是对标签和默认映射规则的介绍。
+一类标签为 `Anime`、`Music`、`Comic`、`Novel`、`Action`、`Picture`、`Software`、`Others`，一般必须指定一个一类标签，若未指定则会以默认分类进行发布。目前 `Others` 等效于未指定一类标签，多个二类标签会优先使用排在首位的二类标签。下面是对标签和默认映射规则的介绍。
 
 注：
 - tags 列中的 `Default` 为未指定此类标签时依据上一类标签所映射的默认分类，站点列下为 `Default` 时则使用 Default 的值
 - 表格横轴使用的是[支持站点中列出的配置名称](https://github.com/AmusementClub/OKP#%E6%94%AF%E6%8C%81%E7%AB%99%E7%82%B9)，最末列的 comment 是对 tag 范围的解释
 - acgnx_asia 分类与 dmhy 大体相同，acgnx_global 分类与 nyaa 大体相同，故均省略不表
 - nyaa 的分类格式为 *一级分类 - 二级分类*
+- 使用多个标签时，应使用逗号分隔各标签（与标签属于几类和顺序无关），如 `Anime, Collection` 对应的是下方 `Anime` 中 tag 列值为 `Collection` 的情况
 
 ## Default / Others
 

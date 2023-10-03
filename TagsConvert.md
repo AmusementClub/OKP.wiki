@@ -11,6 +11,7 @@
 - acgnx_asia 分类与 dmhy 大体相同，acgnx_global 分类与 nyaa 大体相同，故均省略不表
 - nyaa 的分类格式为 *一级分类 - 二级分类*
 - 使用多个标签时，应使用逗号分隔各标签（与标签属于几类和顺序无关），如 `Anime, Collection` 对应的是下方 `Anime` 中 tag 列值为 `Collection` 的情况
+- `Collection` 可以用 `Batch` 替代，二者具有相同的意义
 
 ## Default / Others
 
